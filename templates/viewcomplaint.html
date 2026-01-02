@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Complaint </title>
+</head>
+<body>
+    <h2>View Complaint</h2>
+    <table border="1">
+
+<tr>
+    <th>Name</th>
+    <th>Subject</th>
+    <th>Description</th>
+    <th>Complaint date </th>
+    <th>Reply</th>
+    <th>action</th>
+</tr>
+{% for i in val %}
+<tr>
+    <td>{{i.USERID.Name}}</td>
+    <td>{{i.Subject }}</td>
+    <td>{{i.Description }}</td>
+    <td>{{i.ComplaintDate }}</td>
+    <td>{{i.Reply }}</td>
+    <form method="post" action="SendReply/{{ i.id }}">
+        {% csrf_token %}
+    <td>
+        <textarea name="reply" id=""></textarea>
+        <input type="submit">
+    </td>
+    </form>
+</tr>
+{% endfor %}
+</table>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Trip </title>
+</head>
+<body>
+    <h2>View Trip</h2>
+    <table border="1">
+
+<tr>
+    <th>Name</th>
+    <th>Traveler</th>
+    <th>Ph.no</th>
+    <th>Start Location  </th>
+    <th>End Location</th>
+    <th>Waypoint</th>
+    <th>Distance </th>
+    <th>Estimated </th>
+</tr>
+{% for i in val %}
+<tr>
+    <td>{{ i.USERID.Name }}</td>
+    <td>{{ i.TRAVELERID }}</td>
+    <td>{{ i.PhoneNo.Name }}</td>
+    <td>{{ i.StartLocation}}</td>
+    <td>{{ i.EndLocation}}</td>
+    <td>{{ i.WayPoint}}</td>
+    <td>{{ i.Distance_Km}}</td>
+    <td></td>
+</tr>
+{% endfor %}
+</table>
+</body>
+</html>

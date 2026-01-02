@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Booking </title>
+</head>
+<body>
+    <h2>View Booking</h2>
+    <table border="1">
+
+<tr>
+    <th>User</th>
+    <th>Ph.no</th>
+    <th>Traveler</th>
+    <th>Ph.no</th>
+    <th>Pickup Location  </th>
+    <th>Dropping Location</th>
+    <th>Parcel Details</th>
+    <th>Category </th>
+    <th>Status </th>
+    <th>Final Amount </th>
+</tr>
+{% for i in val %}
+<tr>
+    <td>{{ i.USERID.Name }}</td>
+    <th>{{ i.USERID.PhoneNo }}</th>
+    <td>{{ i.TRAVELERID.Name }}</td>
+    <td>{{ i.TRAVELERID.PhoneNo }}</td>
+    <td>{{ i.PickupLocation }}</td>
+    <td>{{ i.DropLocation }}</td>
+    <td>{{ i.DeliveryDetails }}</td>
+    <td>{{ i.Category }}</td>
+    <td>{{ i.BookingStatus }}</td>
+    <td>{{ i.Amount }}</td>
+</tr>
+{% endfor %}
+</table>
+</body>
+</html>
